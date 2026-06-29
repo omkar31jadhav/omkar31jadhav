@@ -1,85 +1,56 @@
 # Hi, I'm Omkar Jadhav 👋
 
-**M.Sc. Machine Learning & Data Analytics Student | AI & ML Engineer | Germany 🇩🇪**
+### M.Sc. Machine Learning & Data Analytics @ Hochschule Aalen, Germany 🇩🇪
 
-I'm currently pursuing my Master's in **Machine Learning & Data Analytics** at **Hochschule Aalen, Germany**. I enjoy building intelligent systems that combine **Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Natural Language Processing (NLP), and Data Analytics** to solve real-world problems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omkarjadhav3149@gmail.com)
 
-Over the past few years, I have worked on projects ranging from conversational AI and enterprise RAG systems to deep learning and predictive analytics. My goal is to build AI solutions that are practical, scalable, and deliver measurable value.
+I'm passionate about building practical AI systems using **Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), NLP, and Data Analytics**.
 
----
+Currently exploring enterprise AI applications, conversational AI, and intelligent document retrieval systems while pursuing my Master's in Germany.
 
-## 🚀 What I'm Currently Working On
+## 💡 Areas of Interest
 
-* 🤖 Enterprise Conversational AI & RAG Applications
-* 🧠 Large Language Models (LLMs) and Agentic AI
+* 🤖 Machine Learning & Deep Learning
+* 🧠 Large Language Models (LLMs)
 * 📄 Retrieval-Augmented Generation (RAG)
-* 💬 Conversational AI & Chatbot Development
-* 📊 Data Analytics & Machine Learning
+* 💬 Conversational AI
+* 📊 Data Analytics
 * 🔍 Natural Language Processing (NLP)
 
 ---
 
-## 💼 Featured Projects
+## 🚀 Featured Work
 
-### 🤖 AI-Powered Conversational Retrieval Platform
-
-Developed an enterprise-style conversational AI platform using **LangChain, LangGraph, ChromaDB, SQL, and Streamlit** to enable semantic document retrieval, contextual question answering, and citation-aware responses powered by Large Language Models.
-
-### 🛡️ Insurance Fraud Detection
-
-Built a machine learning pipeline for fraud prediction using **Python, Pandas, Scikit-learn, and XGBoost**, including exploratory data analysis, feature engineering, model evaluation, and performance comparison.
-
-### 🎙️ Deepfake Voice Detection
-
-Co-authored an **IEEE publication** on detecting AI-generated speech using **CNN-BiLSTM** and feature-based ensemble learning for real-time deepfake voice detection.
+| Project                                         | Description                                                                      |
+| ----------------------------------------------- | -------------------------------------------------------------------------------- |
+| 🤖 AI-Powered Conversational Retrieval Platform | Enterprise RAG platform using LangChain, LangGraph, ChromaDB, SQL and Streamlit. |
+| 🛡️ Insurance Fraud Detection                   | Machine learning pipeline using Python, Pandas, Scikit-learn and XGBoost.        |
+| 🎙️ Deepfake Voice Detection                    | IEEE published research on AI-generated speech detection using CNN-BiLSTM.       |
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠 Tech Stack
 
-**Programming Languages**
+**Languages**
 
-* Python
-* SQL
+Python • SQL
 
-**Machine Learning & AI**
+**AI & Machine Learning**
 
-* TensorFlow
-* PyTorch
-* Scikit-learn
-* Computer Vision
-* Deep Learning
-* Model Evaluation
-
-**Generative AI**
-
-* Large Language Models (LLMs)
-* LangChain
-* LangGraph
-* Prompt Engineering
-* Retrieval-Augmented Generation (RAG)
-* Conversational AI
+TensorFlow • PyTorch • Scikit-learn • LangChain • LangGraph • RAG • LLMs
 
 **Data Analytics**
 
-* Pandas
-* NumPy
-* Data Cleaning
-* Feature Engineering
-* Data Preprocessing
+Pandas • NumPy • Data Cleaning • Feature Engineering
 
-**Tools & Platforms**
+**Tools**
 
-* Git
-* GitHub
-* Streamlit
-* ChromaDB
-* VS Code
-* Jupyter Notebook
+Git • GitHub • Streamlit • ChromaDB • VS Code • Jupyter Notebook
 
 ---
 
-## 📖 Publications
+## 📚 Publication
 
 **IEEE Xplore**
 
@@ -90,30 +61,16 @@ Co-authored an **IEEE publication** on detecting AI-generated speech using **CNN
 ## 🌱 Currently Learning
 
 * Agentic AI
+* Multi-Agent Systems
 * LLMOps
 * AI Evaluation
-* Multi-Agent Systems
 * Advanced RAG Architectures
 
 ---
 
-## 🎯 Career Interests
+## 🤝 Connect with Me
+I'm always open to discussing Machine Learning, AI, NLP, and Data Analytics projects, research collaborations, and working student opportunities in Germany.
 
-I'm actively looking for opportunities in:
-
-* Machine Learning Engineering
-* AI Engineering
-* Data Analytics
-* NLP & Conversational AI
-* Generative AI
-* Applied Machine Learning Research
-
----
-
-## 📫 Let's Connect
-
-* 💼 LinkedIn: *Add your LinkedIn URL*
-* 📧 Email: **[omkarjadhav3149@gmail.com](mailto:omkarjadhav3149@gmail.com)**
-* 📍 Aalen, Germany
-
-Thanks for visiting my GitHub! Feel free to explore my repositories and connect if you'd like to collaborate on AI, Machine Learning, or Data Analytics projects.
+- 💼 [LinkedIn](https://www.linkedin.com/in/omkar-jadhav-80a927282/)
+- 📧 [omkarjadhav3149@gmail.com](mailto:omkarjadhav3149@gmail.com)
+- 📍 Aalen, Germany
